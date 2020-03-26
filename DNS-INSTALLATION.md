@@ -17,3 +17,7 @@ commande de lancement du container
 
 commande pour entrer dans le container
  - _sudo docker exec -ti bind bash_
+
+## terminer
+
+ - /etc/init.d/bind9 reload__
