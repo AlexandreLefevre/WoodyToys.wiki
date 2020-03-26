@@ -20,4 +20,4 @@ commande pour entrer dans le container
 
 ## terminer
 
- - /etc/init.d/bind9 reload__
+ - _/etc/init.d/bind9 reload_
