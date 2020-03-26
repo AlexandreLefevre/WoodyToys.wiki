@@ -1,4 +1,3 @@
-## Sites Web
 ### 1 site vitrine 
 
 STATIQUE --> HTML/CSS
