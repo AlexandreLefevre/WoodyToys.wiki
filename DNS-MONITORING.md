@@ -1,0 +1,1 @@
+Vérification DNS --->  [MXToolox](https://mxtoolbox.com/SuperTool.aspx?action=dns%3awt2-7.ephec-ti.be&run=toolpage)
