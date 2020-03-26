@@ -8,6 +8,7 @@
  - [installation](https://github.com/AlexandreLefevre/WoodyToys/wiki/DNS-INSTALLATION)
  - [configuration](https://github.com/AlexandreLefevre/WoodyToys/wiki/DNS-CONFIGURATION)
  - [troubleshooting](https://github.com/AlexandreLefevre/WoodyToys/wiki/DNS-TROUBLESHOOTING)
+ - [monitoring](https://github.com/AlexandreLefevre/WoodyToys/wiki/DNS-MONITORING)
 
 ## WEB
  - [installation](https://github.com/AlexandreLefevre/WoodyToys/wiki/WEB-INSTALLATION)
