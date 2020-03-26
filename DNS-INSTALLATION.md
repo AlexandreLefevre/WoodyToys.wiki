@@ -2,7 +2,7 @@ Pour accéder a notre site vitrine --> [https://www.wt2-7.ephec-ti.be](https://w
 
 Pour accéder a notre site de vente b2b --> [https://b2b.wt2-7.ephec-ti.be](https://b2b.wt2-7.ephec-ti.be)
 
-Pour accéder a notre site reservé aux employers --> [https://intranet.wt2-7.ephec-ti.be](https://intranet.wt2-7.ephec-ti.be)
+Pour accéder a notre site reservé aux employers --> [http://intranet.wt2-7.ephec-ti.be](http://intranet.wt2-7.ephec-ti.be)
 
 ## installation
 
