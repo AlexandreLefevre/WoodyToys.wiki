@@ -1,8 +1,8 @@
-Pour accéder a notre site vitrine --> [http://www.wt2-7.ephec-ti.be/www](http://www.wt2-7.ephec-ti.be/www)
+Pour accéder a notre site vitrine --> [https://www.wt2-7.ephec-ti.be](https://www.wt2-7.ephec-ti.be)
 
-Pour accéder a notre site de vente b2b --> [http://www.wt2-7.ephec-ti.be/b2b](http://www.wt2-7.ephec-ti.be/b2b)
+Pour accéder a notre site de vente b2b --> [https://b2b.wt2-7.ephec-ti.be](https://b2b.wt2-7.ephec-ti.be)
 
-Pour accéder a notre site reservé aux employers --> [http://www.wt2-7.ephec-ti.be/intranet](http://www.wt2-7.ephec-ti.be/intranet)
+Pour accéder a notre site reservé aux employers --> [http://intranet.wt2-7.ephec-ti.be](https://intranet.wt2-7.ephec-ti.be)
 
 ## installation
 
