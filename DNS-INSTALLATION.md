@@ -13,7 +13,7 @@ construction de l'image sur le dockerhub
  - _sudo docker pull sameersbn/bind_
 
 commande de lancement du container
- - _sudo docker run --name bind -d --restart=always \ --publish 53:53/tcp --publish 53:53/udp - v /home/bind/:/data/sameersbn/bind:latest_
+ - _sudo docker run --name bind -d --restart=always \ --publish 53:53/tcp --publish 53:53/udp - v /home/gilles/bind/:/data/sameersbn/bind:latest_
 
 commande pour entrer dans le container
  - _sudo docker exec -ti bind bash_
