@@ -75,8 +75,8 @@ Enfin, de manière secondaire, il vous est demandé d’explorer des fonctionnal
 
 ## Schéma
 
-### logique woodyToys
-![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/Mssion%201/logique_mission1.png)
-### physique woodyToys
-![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/Mssion%201/physique_mission1.png)
+### schéma woodyToys
+![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/Mssion%202/WoodyToys.png)
+### schéma prototype
+![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/Mssion%202/Prototype.png)
 
