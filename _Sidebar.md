@@ -1,7 +1,7 @@
 ### WoodyToys 
  - [HOME](https://github.com/AlexandreLefevre/WoodyToys/wiki)
  - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-woodytoys)
- - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/wiki#physique-woodytoys)
+ - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-prototype)
  - [RAPPORT](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
 ### Mission 1
 ## DNS
