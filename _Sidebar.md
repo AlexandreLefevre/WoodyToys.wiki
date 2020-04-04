@@ -1,6 +1,6 @@
 ### WoodyToys 
  - [HOME](https://github.com/AlexandreLefevre/WoodyToys/wiki)
- - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#logique-woodytoys)
+ - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-woodytoys)
  - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/wiki#physique-woodytoys)
  - [RAPPORT](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
 ### Mission 1
