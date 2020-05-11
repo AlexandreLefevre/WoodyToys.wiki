@@ -13,6 +13,7 @@
  - [installation](https://github.com/AlexandreLefevre/WoodyToys/wiki/WEB-INSTALLATION)
  - [configuration](https://github.com/AlexandreLefevre/WoodyToys/wiki/WEB-CONFIGURATION)
  - [troubleshooting](https://github.com/AlexandreLefevre/WoodyToys/wiki/WEB-TROUBLESHOOTING)
+ - [monitoring](https://github.com/AlexandreLefevre/WoodyToys/wiki/WEB-MONITORING)
 
 ## BDD
  - [installation](https://github.com/AlexandreLefevre/WoodyToys/wiki/BDD-INSTALLATION)
