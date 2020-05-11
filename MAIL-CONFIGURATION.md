@@ -1,7 +1,7 @@
-configuration DOVECOT pour reception des mails
+configuration DOVECOT
 
 [dovecot](https://github.com/AlexandreLefevre/WoodyToys/tree/master/Mail/Dovecot)
 
-configuration POSTFIX pour l'envois des mails
+configuration POSTFIX
 
 [postfix](https://github.com/AlexandreLefevre/WoodyToys/tree/master/Mail/Postfix)
