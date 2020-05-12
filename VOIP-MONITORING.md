@@ -12,7 +12,7 @@ Il est préférable de ne pas se lancer dans une modification du plan d’adress
 
 
 **Numéro - username -**
-**Département - **
+**Département -**
 **Voicemail**
 
 5001 - directeur -
