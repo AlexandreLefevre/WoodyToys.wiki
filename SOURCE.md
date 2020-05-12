@@ -21,3 +21,5 @@ https://mxtoolbox.com/SuperTool.aspx%E2%80%8B
 https://www.digitalocean.com/community/tutorials/how-to-configure-a-mail-server-using-postfix-dovecot-mysql-and-spamassassin
 
 -VOIP : https://www.networklab.fr/configuration-basique-dasterisk/
+
+https://downloads.asterisk.org/pub/telephony/asterisk/
