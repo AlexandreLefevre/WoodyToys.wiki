@@ -26,3 +26,51 @@ Les comptables peuvent joindre l’extérieur et tout le monde en interne à l'e
 Les  commerciaux peuvent joindre l’extérieur et tout le monde en interne à l'exception du directeur.
 
 La direction dispose d’un numéro et peut joindre tout le monde (interne comme externe). Ce numéro ne peut être joint directement, les appels sont redirigés vers la secrétaire qui peut alors transférer les appels vers la direction.
+
+### DIALPLAN
+
+
+
+**Numéro - username -**
+**Département -**
+**Voicemail**
+
+5001 - directeur -
+Directorat -
+5001
+
+5002 - secretaire -
+Directorat -
+5002
+
+6000 - comptableBureau -
+Comptabilite -
+/
+
+6001 - comptable1 -
+Comptabilite -
+6000
+
+6002 - comptable2 -
+Comptabilite -
+6000
+
+7001 - commercial1 -
+Commercial -
+7001
+
+7002 - commercial2 -
+Commercial -
+7002
+
+8001 - gilles -
+Atelier -
+8001
+
+8002 - alexandre -
+Atelier -
+8002
+
+8003 - cyril -
+Atelier -
+8003
