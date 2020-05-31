@@ -78,5 +78,5 @@ Enfin, de manière secondaire, il vous est demandé d’explorer des fonctionnal
 ### schéma woodyToys
 ![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/Mssion%203/WoodyToys.png)
 ### schéma prototype
-![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/Mssion%203/Prototype.png)
+![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/prototype.png)
 
