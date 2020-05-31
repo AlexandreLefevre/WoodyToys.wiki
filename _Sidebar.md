@@ -1,9 +1,11 @@
 ### WoodyToys 
  - [HOME](https://github.com/AlexandreLefevre/WoodyToys/wiki)
- - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-woodytoys)
- - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-prototype)
  - [SOURCE](https://github.com/AlexandreLefevre/WoodyToys/wiki/SOURCE)
  - [Conclusion personnelle]
+
+### Schémas
+ - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-woodytoys)
+ - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-prototype)
 
 ### Rapports finaux
  - [Rapport client](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
