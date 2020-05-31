@@ -5,7 +5,7 @@
 
 ### Schémas
  - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-woodytoys)
- - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-prototype)
+ - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/prototype.png)
 
 ### Rapports finaux
  - [Rapport client](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
