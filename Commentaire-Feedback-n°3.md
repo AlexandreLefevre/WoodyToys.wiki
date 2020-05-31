@@ -6,5 +6,16 @@ Brève explication des différentes attaques possible sur le VOIP.
 
 ### Rapport Client
 ### Rapport Technique
+
+ajout methodologie pour la configuration des element
+
+mxtoolbox service mail
+
+
 ### Schéma WoodyToys
+
+ajout des subnets.
+
 ### Schéma Prototype
+
+bon dans l'ensemble.
