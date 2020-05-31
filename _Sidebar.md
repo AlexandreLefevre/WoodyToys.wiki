@@ -4,7 +4,7 @@
  - [Conclusion personnelle]
 
 ### Schémas
- - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/wiki#sch%C3%A9ma-woodytoys)
+ - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/woodytoys.png)
  - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/prototype.png)
 
 ### Rapports finaux
