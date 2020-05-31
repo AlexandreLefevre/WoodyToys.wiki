@@ -76,7 +76,7 @@ Enfin, de manière secondaire, il vous est demandé d’explorer des fonctionnal
 ## Schéma
 
 ### schéma woodyToys
-![]![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.15752-9/101570975_285462955829403_6663011950034681856_n.png?_nc_cat=106&_nc_sid=b96e70&_nc_ohc=To84zDB2luEAX-zcyEZ&_nc_ht=scontent.fbru1-1.fna&oh=c065b1b575bb2d9008ab4c2750353359&oe=5EFA5E96)
+![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/woodytoys.png)
 ### schéma prototype
 ![](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/prototype.png)
 
