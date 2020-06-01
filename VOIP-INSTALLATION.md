@@ -1,4 +1,4 @@
-image docker utiliser actuellement pour le serveur voip
+image docker utilisée actuellement pour le serveur voip.
 
 `https://hub.docker.com/r/matiuso/debisterisk`
 
