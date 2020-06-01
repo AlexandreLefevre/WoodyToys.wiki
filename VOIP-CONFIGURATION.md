@@ -1,10 +1,10 @@
-4 fichier a modifier dans le container:
+4 fichiers à modifier dans le container:
 
 [configuration](https://github.com/AlexandreLefevre/WoodyToys/tree/master/VoIP/conf)
 
 `cd /etc/asterisk`
 
- - users.conf -> création des utiisateurs
+ - users.conf -> création des utilisateurs
  - extensions.conf -> Dialplan
  - sip.conf -> configuration sip
  - voicemail.conf -> configuration boite vocale
@@ -23,7 +23,7 @@ Le service comptable dispose d’un numéro unique permettant de joindre le prem
 
 Les comptables peuvent joindre l’extérieur et tout le monde en interne à l'exception du directeur.
 
-Les  commerciaux peuvent joindre l’extérieur et tout le monde en interne à l'exception du directeur.
+Les commerciaux peuvent joindre l’extérieur et tout le monde en interne à l'exception du directeur.
 
 La direction dispose d’un numéro et peut joindre tout le monde (interne comme externe). Ce numéro ne peut être joint directement, les appels sont redirigés vers la secrétaire qui peut alors transférer les appels vers la direction.
 
