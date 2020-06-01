@@ -1,7 +1,7 @@
 ### WoodyToys 
  - [HOME](https://github.com/AlexandreLefevre/WoodyToys/wiki)
  - [SOURCE](https://github.com/AlexandreLefevre/WoodyToys/wiki/SOURCE)
- - [Conclusion personnelle]
+ - [Conclusion personnelle](https://github.com/AlexandreLefevre/WoodyToys/wiki/Conclusion-personnelle)
 
 ### Schémas
  - [SCHEMA WOODYTOYS](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/woodytoys.png)
