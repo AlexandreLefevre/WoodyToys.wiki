@@ -2,6 +2,12 @@
 
 [docker hub woodyToys <3](https://hub.docker.com/repository/docker/seletpoivre/woodytoys/general)
 
+Pour accéder a notre site vitrine --> [https://www.wt2-7.ephec-ti.be](https://www.wt2-7.ephec-ti.be)
+
+Pour accéder a notre site de vente b2b --> [https://b2b.wt2-7.ephec-ti.be](https://b2b.wt2-7.ephec-ti.be)
+
+Pour accéder a notre site reservé aux employers --> [http://intranet.wt2-7.ephec-ti.be](http://intranet.wt2-7.ephec-ti.be)
+
 ## Projet admin 2 EPHEC
 
 Dans le cadre de ce cours, il nous est demandé de mettre en place une
