@@ -1,11 +1,11 @@
 ## Postfix
 
-serveur de messagerie qui permet l'envois de mails.
+Serveur de messagerie qui permet l'envoie de mails.
 
 `apt -get install postfix`
 
 ## Dovecot
 
-serveur de messagerie qui permet la reception de mails.
+Serveur de messagerie qui permet la réception de mails.
 
 `apt -get install dovecot-common dovecot -imapd`
