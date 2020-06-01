@@ -13,5 +13,5 @@ Il m'a fallu du temps pour me mettre dans le projet étant vraiment perdu au dé
 Je me suis surtout penché sur la rédaction des rapports des différentes missions et essayer un maximum d'aider pour créer les différents services mises en place tout au long du projet. 
 Nous avons bien su collaborer en tant que groupe durant ce projet et créer un maximum des services demander pour la réalisation de celui-ci
 ## conclusion
-Je suis content de où nous en sommes avec ce projet étant donné le départ que nous avons appris et où nous étions dans ce domaine au début du quadri. Je pense que ce projet est très important dans notre cursus et nous permet de découvrir pas mal de choses importantes pour notre futur. 
+Je suis content de où nous en sommes avec ce projet étant donné le départ que nous avons pris et où nous étions dans ce domaine au début du quadri. Je pense que ce projet est très important dans notre cursus et nous permet de découvrir pas mal de choses dans l'infrastructure et l'admin importantes pour notre futur. 
 Bien que tous les services demandés ne soient pas encore en place nous en avons réalisé la majorité et je me réjouis de cela. Nous pourrions encore améliorer ceux-ci, comme dans tout projet, mais je suis heureux du résultat des différents services que nous avons mis en place.
