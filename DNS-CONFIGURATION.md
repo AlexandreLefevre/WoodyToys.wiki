@@ -1,4 +1,4 @@
-[config DNS](https://github.com/AlexandreLefevre/WoodyToys/tree/master/DNS)
+lien vers les fichiers config : [config DNS](https://github.com/AlexandreLefevre/WoodyToys/tree/master/DNS)
 
  -  Dans le fichier named.conf.local nous avons ajouté une zone de type master.
 
