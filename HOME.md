@@ -8,7 +8,7 @@ Pour accéder à notre site de vente b2b --> [https://b2b.wt2-7.ephec-ti.be](htt
 
 Pour accéder à notre site réservé aux employés --> [http://intranet.wt2-7.ephec-ti.be](http://intranet.wt2-7.ephec-ti.be)
 
-Adresses mail créés --> 
+Adresses mail créées --> 
 
                         contact@wt2-7.ephec-ti.be
                         
