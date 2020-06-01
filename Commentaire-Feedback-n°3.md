@@ -25,4 +25,4 @@ Notre schéma était dans l'ensemble validé par notre groupe correcteur, nous a
 
 ### Schéma Prototype
 
-bon dans l'ensemble.
+Le schéma était correcte dans l'ensemble.
