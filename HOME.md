@@ -6,7 +6,7 @@ Pour accéder à notre site vitrine --> [https://www.wt2-7.ephec-ti.be](https://
 
 Pour accéder à notre site de vente b2b --> [https://b2b.wt2-7.ephec-ti.be](https://b2b.wt2-7.ephec-ti.be)
 
-Pour accéder à notre site reservé aux employers --> [http://intranet.wt2-7.ephec-ti.be](http://intranet.wt2-7.ephec-ti.be)
+Pour accéder à notre site réservé aux employés --> [http://intranet.wt2-7.ephec-ti.be](http://intranet.wt2-7.ephec-ti.be)
 
 Adresses mail créés --> 
 
