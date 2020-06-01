@@ -12,6 +12,6 @@ Site de monitoring : https://uptimerobot.com/
 
 Nous l’avons configuré pour qu’il ping régulièrement nos sites web pour constater s’ils sont toujours ‘’ up ‘’.
 
-![moni](https://cdn.discordapp.com/attachments/712410725108285482/717054854647906394/Capture_decran_84.png)
+![moni](https://cdn.discordapp.com/attachments/712410725108285482/717057109337833504/Capture_decran_85.png)
 
 
