@@ -1,6 +1,6 @@
 Image docker utilisée actuellement pour le serveur voip.
 
-https://hub.docker.com/layers/seletpoivre/woodytoys/latest
+https://hub.docker.com/r/seletpoivre/woodytoys/tags
 
 `docker pull seletpoivre/woodytoys:latest`
 
