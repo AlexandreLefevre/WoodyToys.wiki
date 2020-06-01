@@ -8,6 +8,6 @@ Test sur le vps.
 
 `nmap -> voir les ports (si ils sont ouvert ou non)`
 
-Plus information.
+Plus d'informations.
 
 `sudo docker inspect bind`
