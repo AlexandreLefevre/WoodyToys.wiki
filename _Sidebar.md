@@ -8,7 +8,7 @@
  - [SCHEMA PROTOTYPE](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Schemas/final/prototype.png)
 
 ### Rapports finaux
- - [Rapport client](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
+ - [Rapport client](https://github.com/AlexandreLefevre/WoodyToys/blob/master/Rapports/Final/client_final.pdf)
  - [Rapport technique](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
  - [Rapport sécurité](https://github.com/AlexandreLefevre/WoodyToys/wiki/RAPPORT)
  - [Commentaire feedback n3](https://github.com/AlexandreLefevre/WoodyToys/wiki/Commentaire-Feedback-n%C2%B03)
