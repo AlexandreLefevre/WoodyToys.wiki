@@ -12,4 +12,4 @@ DYNAMIQUE --> PhP/MySQL
 
 ## Codes
 
-[siteWeb](https://github.com/AlexandreLefevre/WoodyToys/tree/master/Web)
+lien vers les configs : [siteWeb](https://github.com/AlexandreLefevre/WoodyToys/tree/master/Web)
