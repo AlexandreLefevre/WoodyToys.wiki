@@ -1,6 +1,6 @@
 4 fichiers à modifier dans le container:
 
-[configuration](https://github.com/AlexandreLefevre/WoodyToys/tree/master/VoIP/conf)
+lien vers configuration :  [configuration](https://github.com/AlexandreLefevre/WoodyToys/tree/master/VoIP/conf)
 
 `cd /etc/asterisk`
 
